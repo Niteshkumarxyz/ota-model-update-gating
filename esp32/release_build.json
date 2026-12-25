@@ -1,0 +1,55 @@
+{
+ "report": {
+  "A": {
+   "selftest_acc": 0.82,
+   "crit_recall": 0.7333333333333333,
+   "acc_ok": true,
+   "crit_ok": true
+  },
+  "B": {
+   "selftest_acc": 0.82,
+   "crit_recall": 0.7333333333333333,
+   "acc_ok": true,
+   "crit_ok": true
+  },
+  "C": {
+   "selftest_acc": 0.6,
+   "crit_recall": 0.7333333333333333,
+   "acc_ok": false,
+   "crit_ok": true
+  },
+  "T": {
+   "selftest_acc": 0.83,
+   "crit_recall": 0.6166666666666667,
+   "acc_ok": true,
+   "crit_ok": false
+  },
+  "D": {
+   "selftest_acc": 0.82,
+   "crit_recall": 0.8,
+   "acc_ok": true,
+   "crit_ok": true
+  }
+ },
+ "sizes": {
+  "A": 32980,
+  "B": 32980,
+  "C": 32980,
+  "T": 32980,
+  "D": 32980
+ },
+ "sha256": {
+  "A": "8c9fe4bb76ba1b55fd29968ffa46e204f724f2b019995f305dd99a274c09b717",
+  "B": "7f9585db0ea736202aba579a47de11dd5182b0ae21b265a2e88ef22f6bf06467",
+  "C": "4f091e1328db7e8a2d5e7dcaabc70ad0e7381736e7893b16381aec07d1149003",
+  "T": "b7964dabd1f94ad6a03da688a313dc89fb33ab2049a3cf99ef283fd47cee5396",
+  "D": "a37462dc14dc60b0ad765fe53e31c1fd582f32f69c6bbcd5c824e5a566e209e6"
+ },
+ "sources": {
+  "A": "gtsrb_s0_pre_r15.pt",
+  "B": "gtsrb_s0_pre_r20.pt",
+  "C": "gtsrb_s0_shift_r25.pt",
+  "T": "gtsrb_s0_targeted_r25.pt",
+  "D": "gtsrb_s0_none_r40.pt"
+ }
+}
