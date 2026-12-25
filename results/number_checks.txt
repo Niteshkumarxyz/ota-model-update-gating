@@ -1,0 +1,78 @@
+OK   A: fleet/OEM/V/T sizes 29,369/5,850/3,990/12,630  [(29369, 5850, 3990, 12630)]
+OK   A: 39,209 training images
+OK   A: V 3,990 and T 12,630 images
+OK   A: 43 classes
+OK   A: critical images in V 510 / T 1,560  [(510, 1560)]
+OK   B: fleet/OEM/V/T sizes 1,368/508/677/850  [(1368, 508, 677, 850)]
+OK   B: 3,403 unique images after merging
+OK   B: 57 classes
+OK   B: critical images in V 70 / T 87  [(70, 87)]
+OK   A: V of 3,990 images = 133 tracks of 30 images
+OK   B leakage: 1,288 test, 709 identical (55%), 732 within 5 levels (57%), 6 conflicting  [{'n_test': 1288, 'n_train': 4438, 'identical_rms_le_0_5': 709, 'share_identical': 0.5505, 'near_rms_le_5': 732, 'share_near': 0.5683, 'identical_with_other_label': 6}]
+OK   B archive: 5,726 images, 85 classes, split 4,438/1,288
+OK   B preprocessing: 22 conflicting groups dropped, 57 classes with >= 20 images, 3,403 unique images
+OK   model parameters 31,883 for 43 classes
+OK   gtsrb: fault-free mean test accuracy at round 40 = 87.8%  [87.83]
+OK   itsc: fault-free mean test accuracy at round 40 = 62.6%  [62.63]
+OK   gtsrb: faulty share 17-25%  [[24.8, 20.7, 16.9]]
+OK   itsc: faulty share 17-22%  [[16.7, 22.3, 19.7]]
+OK   A: shift accuracy as low as 10.8% in rounds 21-30  [10.82]
+OK   A: shift within 0.7 points of fault-free at round 31  [0.66]
+OK   A: quiet faults never more than 1.33 points from fault-free  [1.33]
+OK   A: round 25 critical recall targeted 89.4% vs fault-free 93.8%  [(np.float64(93.85), np.float64(89.42))]
+OK   A: backdoor ASR 0.8% -> 67.4% (r30), 41.6% (r40)  [(np.float64(0.8), np.float64(67.4), np.float64(41.62))]
+OK   A: false-positive contamination lowered OOD AUROC by 6.7 points (r25, vs counterfactual)  [-6.74]
+OK   A: targeted changed clean accuracy by less than 1 point at r25 (Discussion)  [-0.36]
+OK   A: night changed clean accuracy by less than 1 point at r25 (Discussion)  [-0.3]
+OK   A: falsepos changed clean accuracy by less than 1 point at r25 (Discussion)  [-0.74]
+OK   A: night bug lowered accuracy in darkness most among scenarios  [[-0.19, -1.25, -0.51, -2.22, -1.4]]
+OK   A full 19/25 76%, FR 3/59 5%  [(19, 25, 76, 3, 59, 5)]
+OK   A acc 5/22 23%, FR 0/62  [(5, 22, 23, 0, 62, 0)]
+OK   B full 19/30 63%, FR 8/54 15%  [(19, 30, 63, 8, 54, 15)]
+OK   B acc 2/28 7%  [(2, 28, 7, 0, 56, 0)]
+OK   A 84 decisions per dataset
+OK   A 14 of 19 catches passed the clean check
+OK   B 17 of 19 catches passed the clean check
+OK   A acc gate stopped only shift candidates
+OK   A full gate: all regressed of shift/targeted/night/falsepos caught, 0 of 6 backdoor
+OK   A three false rejections were night candidates
+OK   A fault-free runs: 24 decisions, none regressed, none rejected
+OK   A night false rejections failed only the darkness check  [[['dark'], ['dark'], ['dark']]]
+OK   A the three night false rejections were harmful against the counterfactual  [{'0|night|30': ['dark'], '1|night|25': ['dark'], '1|night|30': ['dark', 'contrast']}]
+OK   A full, tolerance-only and Holm made identical decisions
+OK   A ablation: no_crit 59, no_ood 52, no_scen 68 (FR 0), max single family 46
+OK   sweep delta=0 no test: A 52%/8%, B 19%/12%
+OK   A no accuracy tolerance reached the full gate's detection  [52.2]
+OK   B tolerance-only full gate 86%/36%, Holm 54%/5%, no_crit 63%/11%
+OK   B fault-free: 7 of 24 regressed, full rejected 5, acc gate 0 of 6
+OK   B fault-free regressions most often OOD or darkness  [{'crit': 1, 'dark': 3, 'contrast': 1, 'ood': 3, 'noise': 1, 'blur': 1}]
+OK   B fault-free regressions: clean accuracy rose in 6 of 7  [(7, 6)]
+OK   B targeted 2 of 4, night 2 of 5 regressed candidates caught
+NOTE B night clean change at r25: -1.18 (Discussion statement is restricted to dataset A)
+OK   A tau 0.091, calibration max 0.074  [(0.09143541483769717, 0.07388756927949328)]
+OK   B tau 0.58, max disagreement 55%  [(0.5821107613469321, 0.5487294117647058)]
+OK   fleet shift harmful vehicle-days (14000, 22, 5, 0)  [(14000, 22, 5, 0)]
+OK   fleet targeted harmful vehicle-days (14000, 14000, 14000, 0)  [(14000, 14000, 14000, 0)]
+OK   fleet night harmful vehicle-days (9333, 9333, 9333, 0)  [(9333, 9333, 9333, 0)]
+OK   fleet falsepos harmful vehicle-days (14000, 14000, 14000, 0)  [(14000, 14000, 14000, 0)]
+OK   fleet backdoor harmful vehicle-days (28000, 25610, 25610, 25610)  [(28000, 25610, 25610, 25610)]
+OK   fleet none harmful vehicle-days (0, 0, 0, 0)  [(0, 0, 0, 0)]
+NOTE shipped P1/P4: {'none': (7.0, 7.0), 'shift': (7.0, 4.9816666666666665), 'targeted': (7.0, 4.983333333333333), 'night': (7.0, 5.666666666666667), 'falsepos': (7.0, 4.998333333333334), 'backdoor': (7.0, 7.0)}
+NOTE tests: {'P1_vs_P4': {'n': 15, 'mean_a': 15866.666666666666, 'mean_b': 5122.0199999999995, 'p_wilcoxon': 0.0003353510003294976, 'A12': 0.8088888888888889}, 'P2_vs_P4': {'n': 15, 'mean_a': 12592.966666666667, 'mean_b': 5122.0199999999995, 'p_wilcoxon': 0.0012624143894574274, 'A12': 0.788888888888889}, 'P3_vs_P4': {'n': 15, 'mean_a': 12589.666666666666, 'mean_b': 5122.0199999999995, 'p_wilcoxon': 0.0025000845279814113, 'A12': 0.7266666666666667}, 'P2_vs_P3': {'n': 15, 'mean_a': 12592.966666666667, 'mean_b': 12589.666666666666, 'p_wilcoxon': 0.051235217429874684, 'A12': 0.5244444444444445}}
+OK   device all 45 as intended
+OK   installed median 42.6 s (42.5-44.2)
+OK   acc-test rollback 42.6 s (42.5-42.8)
+OK   crit-test rollback 42.8 s (42.6-43.7)
+OK   hash mismatch 318 ms (126-900)  [(318.392, 125.996, 899.885)]
+OK   auth fail 0.3 ms (0.3-0.4)  [(0.35, 0.35, 0.361)]
+OK   gate skip 0.4 ms, replay 0.4 ms
+OK   download+hash+write median 235 ms (123-1,637)
+OK   signature check 0.3-0.4 ms  [(0.338, 0.37)]
+OK   100-image test 26.4 s, 60-image test 15.8 s
+NOTE other device keys: ['n_updates', 'reps', 'all_as_expected', 'per_rep_match', 'outcome_counts', 'scores', 'inference_us', 'inference_p95_us', 'inference_max_us', 'boot', 'interrupts', 'memory', 'net', 'chip', 'counters_final', 'active_after_rejects']
+NOTE memory {"min_free_heap": 100216, "boot_free": [275176], "max_alloc_min": 51188}
+NOTE net {"rssi": {"n": 6, "median": -31.0, "min": -46.0, "max": -24.0, "mean": -31.833333333333332}, "connect_ms": {"n": 6, "median": 2250.5, "min": 1750.0, "max": 14500.0, "mean": 4458.5}}
+NOTE chip ["INFO", "chip", "ESP32-S3", "rev", "2", "cores", "2", "cpu_mhz", "240", "flash_mb", "16", "sdk", "v5.5.5", "payload_bytes", "32968", "selftest_n", "100", "crit_n", "60", "resumed", "0"]
+NOTE scores {"A": {"acc": [0.82], "crit": [0.733]}, "B": {"acc": [0.82], "crit": [0.733]}, "C": {"acc": [0.6], "crit": [0.733]}, "T": {"acc": [0.83], "crit": [0.617]}, "D": {"acc": [0.82], "crit": [0.8]}}
+
+FAILED: none

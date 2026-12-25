@@ -1,0 +1,732 @@
+{
+ "n_updates": 45,
+ "reps": [
+  1,
+  2,
+  3,
+  4,
+  5
+ ],
+ "all_as_expected": true,
+ "per_rep_match": {
+  "1": true,
+  "2": true,
+  "3": true,
+  "4": true,
+  "5": true
+ },
+ "outcome_counts": {
+  "INSTALLED": 15,
+  "GATE_REJECTED_SKIPPED": 5,
+  "ACC_TEST_FAIL_ROLLED_BACK": 5,
+  "CRIT_TEST_FAIL_ROLLED_BACK": 5,
+  "HASH_MISMATCH_REJECTED": 5,
+  "AUTH_FAIL_REJECTED": 5,
+  "ANTI_ROLLBACK_REJECTED": 5
+ },
+ "timing_ms": {
+  "INSTALLED": {
+   "total": {
+    "n": 15,
+    "median": 42597.198,
+    "min": 42461.184,
+    "max": 44158.534,
+    "mean": 42767.37386666667
+   },
+   "t_auth": {
+    "n": 15,
+    "median": 0.363,
+    "min": 0.354,
+    "max": 0.37,
+    "mean": 0.36346666666666666
+   },
+   "t_dl": {
+    "n": 15,
+    "median": 235.375,
+    "min": 123.285,
+    "max": 1637.25,
+    "mean": 380.6750666666667
+   },
+   "t_net": {
+    "n": 15,
+    "median": 59.977,
+    "min": 38.557,
+    "max": 1552.71,
+    "mean": 217.864
+   },
+   "t_hash": {
+    "n": 15,
+    "median": 4.27,
+    "min": 3.88,
+    "max": 4.834,
+    "mean": 4.361333333333334
+   },
+   "t_write": {
+    "n": 15,
+    "median": 78.351,
+    "min": 69.04,
+    "max": 243.975,
+    "mean": 131.74353333333332
+   },
+   "t_load": {
+    "n": 15,
+    "median": 9.868,
+    "min": 7.829,
+    "max": 11.024,
+    "mean": 9.666133333333333
+   },
+   "t_act": {
+    "n": 15,
+    "median": 33.325,
+    "min": 15.456,
+    "max": 101.388,
+    "mean": 38.24673333333333
+   },
+   "t_st": {
+    "n": 15,
+    "median": 26411.734,
+    "min": 26406.902,
+    "max": 26414.415,
+    "mean": 26411.66333333333
+   },
+   "t_ct": {
+    "n": 15,
+    "median": 15846.26,
+    "min": 15844.577,
+    "max": 15848.093,
+    "mean": 15846.361000000003
+   },
+   "t_rb": {
+    "n": 15,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   }
+  },
+  "GATE_REJECTED_SKIPPED": {
+   "total": {
+    "n": 5,
+    "median": 0.384,
+    "min": 0.38,
+    "max": 0.388,
+    "mean": 0.3842
+   },
+   "t_auth": {
+    "n": 5,
+    "median": 0.364,
+    "min": 0.36,
+    "max": 0.367,
+    "mean": 0.3638
+   },
+   "t_dl": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_net": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_hash": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_write": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_load": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_act": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_st": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_ct": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_rb": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   }
+  },
+  "ACC_TEST_FAIL_ROLLED_BACK": {
+   "total": {
+    "n": 5,
+    "median": 42624.564,
+    "min": 42492.963,
+    "max": 42848.272,
+    "mean": 42646.225399999996
+   },
+   "t_auth": {
+    "n": 5,
+    "median": 0.357,
+    "min": 0.353,
+    "max": 0.359,
+    "mean": 0.3564
+   },
+   "t_dl": {
+    "n": 5,
+    "median": 271.325,
+    "min": 129.362,
+    "max": 381.36,
+    "mean": 248.80540000000002
+   },
+   "t_net": {
+    "n": 5,
+    "median": 45.697,
+    "min": 41.23,
+    "max": 129.545,
+    "mean": 69.833
+   },
+   "t_hash": {
+    "n": 5,
+    "median": 4.228,
+    "min": 3.922,
+    "max": 4.566,
+    "mean": 4.203200000000001
+   },
+   "t_write": {
+    "n": 5,
+    "median": 207.649,
+    "min": 73.206,
+    "max": 236.402,
+    "mean": 164.0366
+   },
+   "t_load": {
+    "n": 5,
+    "median": 10.508,
+    "min": 9.086,
+    "max": 13.356,
+    "mean": 10.966399999999998
+   },
+   "t_act": {
+    "n": 5,
+    "median": 30.752,
+    "min": 25.238,
+    "max": 161.38,
+    "mean": 58.2418
+   },
+   "t_st": {
+    "n": 5,
+    "median": 26408.694,
+    "min": 26407.089,
+    "max": 26411.764,
+    "mean": 26409.3366
+   },
+   "t_ct": {
+    "n": 5,
+    "median": 15845.992,
+    "min": 15842.862,
+    "max": 15850.298,
+    "mean": 15846.3308
+   },
+   "t_rb": {
+    "n": 5,
+    "median": 52.549,
+    "min": 28.141,
+    "max": 158.18,
+    "mean": 68.0676
+   }
+  },
+  "CRIT_TEST_FAIL_ROLLED_BACK": {
+   "total": {
+    "n": 5,
+    "median": 42766.256,
+    "min": 42609.408,
+    "max": 43723.013,
+    "mean": 42960.7846
+   },
+   "t_auth": {
+    "n": 5,
+    "median": 0.36,
+    "min": 0.357,
+    "max": 0.365,
+    "mean": 0.36079999999999995
+   },
+   "t_dl": {
+    "n": 5,
+    "median": 431.219,
+    "min": 278.304,
+    "max": 1354.341,
+    "mean": 570.4141999999999
+   },
+   "t_net": {
+    "n": 5,
+    "median": 71.368,
+    "min": 52.591,
+    "max": 1097.892,
+    "mean": 336.84839999999997
+   },
+   "t_hash": {
+    "n": 5,
+    "median": 4.123,
+    "min": 4.04,
+    "max": 4.428,
+    "mean": 4.1857999999999995
+   },
+   "t_write": {
+    "n": 5,
+    "median": 220.989,
+    "min": 68.96,
+    "max": 241.772,
+    "mean": 194.2014
+   },
+   "t_load": {
+    "n": 5,
+    "median": 9.209,
+    "min": 8.143,
+    "max": 11.186,
+    "mean": 9.459
+   },
+   "t_act": {
+    "n": 5,
+    "median": 35.156,
+    "min": 21.36,
+    "max": 125.148,
+    "mean": 48.0098
+   },
+   "t_st": {
+    "n": 5,
+    "median": 26410.046,
+    "min": 26407.605,
+    "max": 26411.43,
+    "mean": 26409.966200000003
+   },
+   "t_ct": {
+    "n": 5,
+    "median": 15846.608,
+    "min": 15845.181,
+    "max": 15847.354,
+    "mean": 15846.2372
+   },
+   "t_rb": {
+    "n": 5,
+    "median": 42.949,
+    "min": 37.737,
+    "max": 178.574,
+    "mean": 72.4462
+   }
+  },
+  "HASH_MISMATCH_REJECTED": {
+   "total": {
+    "n": 5,
+    "median": 318.392,
+    "min": 125.996,
+    "max": 899.885,
+    "mean": 455.36260000000004
+   },
+   "t_auth": {
+    "n": 5,
+    "median": 0.362,
+    "min": 0.358,
+    "max": 0.369,
+    "mean": 0.363
+   },
+   "t_dl": {
+    "n": 5,
+    "median": 314.353,
+    "min": 121.12,
+    "max": 896.965,
+    "mean": 451.438
+   },
+   "t_net": {
+    "n": 5,
+    "median": 60.897,
+    "min": 39.777,
+    "max": 647.001,
+    "mean": 238.77200000000002
+   },
+   "t_hash": {
+    "n": 5,
+    "median": 4.3,
+    "min": 4.221,
+    "max": 4.479,
+    "mean": 4.3362
+   },
+   "t_write": {
+    "n": 5,
+    "median": 235.31,
+    "min": 68.927,
+    "max": 238.293,
+    "mean": 197.4918
+   },
+   "t_load": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_act": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_st": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_ct": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_rb": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   }
+  },
+  "AUTH_FAIL_REJECTED": {
+   "total": {
+    "n": 5,
+    "median": 0.35,
+    "min": 0.35,
+    "max": 0.361,
+    "mean": 0.3534
+   },
+   "t_auth": {
+    "n": 5,
+    "median": 0.338,
+    "min": 0.338,
+    "max": 0.35,
+    "mean": 0.3416
+   },
+   "t_dl": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_net": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_hash": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_write": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_load": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_act": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_st": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_ct": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_rb": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   }
+  },
+  "ANTI_ROLLBACK_REJECTED": {
+   "total": {
+    "n": 5,
+    "median": 0.38,
+    "min": 0.379,
+    "max": 0.383,
+    "mean": 0.3804
+   },
+   "t_auth": {
+    "n": 5,
+    "median": 0.358,
+    "min": 0.357,
+    "max": 0.36,
+    "mean": 0.3584
+   },
+   "t_dl": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_net": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_hash": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_write": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_load": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_act": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_st": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_ct": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   },
+   "t_rb": {
+    "n": 5,
+    "median": 0.0,
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0
+   }
+  }
+ },
+ "scores": {
+  "A": {
+   "acc": [
+    0.82
+   ],
+   "crit": [
+    0.733
+   ]
+  },
+  "B": {
+   "acc": [
+    0.82
+   ],
+   "crit": [
+    0.733
+   ]
+  },
+  "C": {
+   "acc": [
+    0.6
+   ],
+   "crit": [
+    0.733
+   ]
+  },
+  "T": {
+   "acc": [
+    0.83
+   ],
+   "crit": [
+    0.617
+   ]
+  },
+  "D": {
+   "acc": [
+    0.82
+   ],
+   "crit": [
+    0.8
+   ]
+  }
+ },
+ "inference_us": {
+  "n": 15,
+  "median": 264104.0,
+  "min": 264054.2,
+  "max": 264149.8,
+  "mean": 264106.72000000003
+ },
+ "inference_p95_us": {
+  "n": 15,
+  "median": 264352.0,
+  "min": 264240.0,
+  "max": 264504.0,
+  "mean": 264360.5333333333
+ },
+ "inference_max_us": 264740,
+ "boot": {
+  "n": 5,
+  "all_hash_ok": true,
+  "restored_versions": [
+   12,
+   22,
+   32,
+   42,
+   52
+  ],
+  "t_restore_ms": {
+   "n": 5,
+   "median": 16.222,
+   "min": 9.912,
+   "max": 20.161,
+   "mean": 15.726800000000003
+  },
+  "t_since_boot_ms": {
+   "n": 5,
+   "median": 1586.362,
+   "min": 1545.258,
+   "max": 1682.259,
+   "mean": 1598.6786
+  },
+  "partial_removed": 5
+ },
+ "interrupts": {
+  "n": 5,
+  "bytes": {
+   "n": 5,
+   "median": 17232.0,
+   "min": 17020.0,
+   "max": 18456.0,
+   "mean": 17392.0
+  },
+  "size": 32980
+ },
+ "memory": {
+  "min_free_heap": 100216,
+  "boot_free": [
+   275176
+  ],
+  "max_alloc_min": 51188
+ },
+ "net": {
+  "rssi": {
+   "n": 6,
+   "median": -31.0,
+   "min": -46.0,
+   "max": -24.0,
+   "mean": -31.833333333333332
+  },
+  "connect_ms": {
+   "n": 6,
+   "median": 2250.5,
+   "min": 1750.0,
+   "max": 14500.0,
+   "mean": 4458.5
+  }
+ },
+ "chip": [
+  "INFO",
+  "chip",
+  "ESP32-S3",
+  "rev",
+  "2",
+  "cores",
+  "2",
+  "cpu_mhz",
+  "240",
+  "flash_mb",
+  "16",
+  "sdk",
+  "v5.5.5",
+  "payload_bytes",
+  "32968",
+  "selftest_n",
+  "100",
+  "crit_n",
+  "60",
+  "resumed",
+  "0"
+ ],
+ "counters_final": {
+  "1": 19,
+  "2": 29,
+  "3": 39,
+  "4": 49,
+  "5": 59
+ },
+ "active_after_rejects": [
+  2
+ ]
+}
