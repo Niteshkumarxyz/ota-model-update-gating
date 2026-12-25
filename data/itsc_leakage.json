@@ -1,0 +1,9 @@
+{
+ "n_test": 1288,
+ "n_train": 4438,
+ "identical_rms_le_0_5": 709,
+ "share_identical": 0.5505,
+ "near_rms_le_5": 732,
+ "share_near": 0.5683,
+ "identical_with_other_label": 6
+}

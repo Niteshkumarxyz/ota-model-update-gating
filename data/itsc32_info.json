@@ -1,0 +1,7 @@
+{
+ "n_train": 4438,
+ "n_test": 1288,
+ "n_classes": 85,
+ "test_images_with_identical_train_hash": 758,
+ "test_share_identical_hash": 0.5885
+}

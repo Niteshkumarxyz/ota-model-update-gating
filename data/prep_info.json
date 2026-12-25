@@ -1,0 +1,21 @@
+{
+ "cifar_gray_matches_earlier_ood_file": 0.9996681640625,
+ "fp_pool": 20000,
+ "gtsrb": {
+  "fleet": 29369,
+  "oem": 5850,
+  "V": 3990,
+  "T": 12630,
+  "V_tracks": 133
+ },
+ "itsc": {
+  "images_in_archive": 5726,
+  "near_duplicate_groups": 3768,
+  "label_conflict_groups_dropped": 22,
+  "unique_images": 3746,
+  "fleet": 1506,
+  "oem": 558,
+  "V": 745,
+  "T": 937
+ }
+}

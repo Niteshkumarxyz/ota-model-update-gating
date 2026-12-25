@@ -1,0 +1,12 @@
+{
+ "images_in_archive": 5726,
+ "near_duplicate_groups": 3768,
+ "label_conflict_groups_dropped": 22,
+ "unique_images_in_kept_classes": 3403,
+ "classes_kept": 57,
+ "min_unique_images_per_class": 20,
+ "fleet": 1368,
+ "oem": 508,
+ "V": 677,
+ "T": 850
+}
